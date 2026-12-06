@@ -181,8 +181,8 @@ The project subsequently completed both tasks successfully.
 The project was successfully executed using: crewai run
 Both tasks completed successfully:
 
-- Customer Support Analyst — completed.
-- Customer Communication Specialist — completed.
+- Customer Support Analyst - completed.
+- Customer Communication Specialist - completed.
 
 The successful test generated an investigation workflow and a customer-ready response.
 
